@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "opex_minus_one": false,
   "vixpiration_minus_one": false,
   "vixpiration": false,
@@ -9,7 +9,7 @@
   "fomc": false,
   "fomcPlusOne": false,
   "cpi": false,
-  "eom": true,
+  "eom": false,
   "eoq": false,
   "opex": false,
   "cpi_minus_one": false,
