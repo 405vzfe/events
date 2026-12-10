@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "opex_minus_one": false,
   "vixpiration_minus_one": false,
   "vixpiration": false,
   "vixpiration_plus_one": false,
   "eoq_plus_one": false,
   "earlyClose": false,
-  "fomc": true,
-  "fomcPlusOne": false,
-  "cpi": false,
+  "fomc": false,
+  "fomcPlusOne": true,
+  "cpi": true,
   "eom": false,
   "eoq": false,
   "opex": false,
-  "cpi_minus_one": true,
+  "cpi_minus_one": false,
   "nfp": false,
   "nfp_minus_one": false
 }
