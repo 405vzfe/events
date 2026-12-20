@@ -1,0 +1,139 @@
+date,event,time_et,status,source
+2027-01-05,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-01-05,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-01-07,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-01-08,umich_prelim,10:00,official,UMich release-date file
+2027-01-14,ppi,08:30,official,OMB + BLS
+2027-01-15,retail_sales,08:30,official,Census calendar + OMB
+2027-01-22,boj,overnight,official,"BOJ calendar; Tokyo date, news lands the prior US evening"
+2027-01-22,umich_final,10:00,official,UMich release-date file
+2027-01-28,gdp_advance,08:30,official,BEA calendar + OMB
+2027-01-28,pce,08:30,official,BEA calendar + OMB
+2027-01-29,eci,08:30,official,OMB
+2027-02-01,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-02-02,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-02-03,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-02-03,treasury_refunding,08:30,official,Treasury; only the first 2027 date is published
+2027-02-04,boe,07:00,official,BOE calendar
+2027-02-04,ecb,08:15,official,ECB calendar
+2027-02-12,ppi,08:30,official,OMB + BLS
+2027-02-12,umich_prelim,10:00,official,UMich release-date file
+2027-02-17,fomc_minutes,14:00,derived,FOMC decision + 21 days; Fed dates not published
+2027-02-17,retail_sales,08:30,official,Census calendar + OMB
+2027-02-25,pce,08:30,official,BEA calendar + OMB
+2027-02-26,umich_final,10:00,official,UMich release-date file
+2027-03-01,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-03-03,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-03-09,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-03-12,ppi,08:30,official,OMB + BLS
+2027-03-12,umich_prelim,10:00,official,UMich release-date file
+2027-03-16,retail_sales,08:30,official,Census calendar + OMB
+2027-03-18,boe,07:00,official,BOE calendar
+2027-03-18,boj,overnight,official,"BOJ calendar; Tokyo date, news lands the prior US evening"
+2027-03-18,ecb,08:15,official,ECB calendar
+2027-03-25,umich_final,10:00,official,UMich release-date file
+2027-03-30,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-03-31,pce,08:30,official,BEA calendar + OMB
+2027-04-01,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-04-05,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-04-07,fomc_minutes,14:00,derived,FOMC decision + 21 days; Fed dates not published
+2027-04-09,umich_prelim,10:00,official,UMich release-date file
+2027-04-14,ppi,08:30,official,OMB + BLS
+2027-04-16,retail_sales,08:30,official,Census calendar + OMB
+2027-04-23,umich_final,10:00,official,UMich release-date file
+2027-04-28,boj,overnight,official,"BOJ calendar; Tokyo date, news lands the prior US evening"
+2027-04-29,boe,07:00,official,BOE calendar
+2027-04-29,ecb,08:15,official,ECB calendar
+2027-04-29,gdp_advance,08:30,official,BEA calendar + OMB
+2027-04-29,pce,08:30,official,BEA calendar + OMB
+2027-04-30,eci,08:30,official,OMB
+2027-05-03,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-05-04,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-05-05,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-05-07,umich_prelim,10:00,official,UMich release-date file
+2027-05-13,ppi,08:30,official,OMB + BLS
+2027-05-14,retail_sales,08:30,official,Census calendar + OMB
+2027-05-19,fomc_minutes,14:00,derived,FOMC decision + 21 days; Fed dates not published
+2027-05-21,umich_final,10:00,official,UMich release-date file
+2027-05-27,pce,08:30,official,BEA calendar + OMB
+2027-06-01,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-06-02,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-06-03,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-06-10,ecb,08:15,official,ECB calendar
+2027-06-11,boj,overnight,official,"BOJ calendar; Tokyo date, news lands the prior US evening"
+2027-06-11,ppi,08:30,official,OMB + BLS
+2027-06-11,umich_prelim,10:00,official,UMich release-date file
+2027-06-16,retail_sales,08:30,official,Census calendar + OMB
+2027-06-17,boe,07:00,official,BOE calendar
+2027-06-25,pce,08:30,official,BEA calendar + OMB
+2027-06-25,russell_recon,16:00,derived,"FTSE Russell rule: 4th Friday of June, 2nd Friday of December; 2027 schedule not published"
+2027-06-25,umich_final,10:00,official,UMich release-date file
+2027-06-29,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-06-30,fomc_minutes,14:00,derived,FOMC decision + 21 days; Fed dates not published
+2027-07-01,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-07-06,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-07-15,ppi,08:30,official,OMB + BLS
+2027-07-16,retail_sales,08:30,official,Census calendar + OMB
+2027-07-16,umich_prelim,10:00,official,UMich release-date file
+2027-07-22,boj,overnight,official,"BOJ calendar; Tokyo date, news lands the prior US evening"
+2027-07-22,ecb,08:15,official,ECB calendar
+2027-07-29,boe,07:00,official,BOE calendar
+2027-07-29,gdp_advance,08:30,official,BEA calendar + OMB
+2027-07-29,pce,08:30,official,BEA calendar + OMB
+2027-07-30,eci,08:30,official,OMB
+2027-07-30,umich_final,10:00,official,UMich release-date file
+2027-08-02,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-08-03,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-08-04,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-08-10,ppi,08:30,official,OMB + BLS
+2027-08-13,umich_prelim,10:00,official,UMich release-date file
+2027-08-16,retail_sales,08:30,official,Census calendar + OMB
+2027-08-18,fomc_minutes,14:00,derived,FOMC decision + 21 days; Fed dates not published
+2027-08-25,pce,08:30,official,BEA calendar + OMB
+2027-08-27,umich_final,10:00,official,UMich release-date file
+2027-08-31,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-09-01,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-09-03,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-09-09,ecb,08:15,official,ECB calendar
+2027-09-10,ppi,08:30,official,OMB + BLS
+2027-09-10,umich_prelim,10:00,official,UMich release-date file
+2027-09-16,boe,07:00,official,BOE calendar
+2027-09-16,retail_sales,08:30,official,Census calendar + OMB
+2027-09-22,boj,overnight,official,"BOJ calendar; Tokyo date, news lands the prior US evening"
+2027-09-24,umich_final,10:00,official,UMich release-date file
+2027-09-30,pce,08:30,official,BEA calendar + OMB
+2027-10-01,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-10-05,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-10-05,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-10-06,fomc_minutes,14:00,derived,FOMC decision + 21 days; Fed dates not published
+2027-10-08,umich_prelim,10:00,official,UMich release-date file
+2027-10-15,ppi,08:30,official,OMB + BLS
+2027-10-15,retail_sales,08:30,official,Census calendar + OMB
+2027-10-22,umich_final,10:00,official,UMich release-date file
+2027-10-28,ecb,08:15,official,ECB calendar
+2027-10-28,gdp_advance,08:30,official,BEA calendar + OMB
+2027-10-28,pce,08:30,official,BEA calendar + OMB
+2027-10-29,boj,overnight,official,"BOJ calendar; Tokyo date, news lands the prior US evening"
+2027-10-29,eci,08:30,official,OMB
+2027-11-01,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-11-02,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-11-03,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-11-04,boe,07:00,official,BOE calendar
+2027-11-05,umich_prelim,10:00,official,UMich release-date file
+2027-11-12,ppi,08:30,official,OMB + BLS
+2027-11-16,retail_sales,08:30,official,Census calendar + OMB
+2027-11-19,umich_final,10:00,official,UMich release-date file
+2027-11-24,pce,08:30,official,BEA calendar + OMB
+2027-12-01,ism_mfg,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-12-01,jolts,10:00,official,"BLS JOLTS schedule, read through a search index"
+2027-12-03,ism_services,10:00,official,"ISM calendar, read through a search index; agrees with the ISM business-day rule"
+2027-12-03,umich_prelim,10:00,official,UMich release-date file
+2027-12-08,fomc_minutes,14:00,derived,FOMC decision + 21 days; Fed dates not published
+2027-12-10,russell_recon,16:00,derived,"FTSE Russell rule: 4th Friday of June, 2nd Friday of December; 2027 schedule not published"
+2027-12-15,ppi,08:30,official,OMB + BLS
+2027-12-15,retail_sales,08:30,official,Census calendar + OMB
+2027-12-16,boe,07:00,official,BOE calendar
+2027-12-16,ecb,08:15,official,ECB calendar
+2027-12-17,boj,overnight,official,"BOJ calendar; Tokyo date, news lands the prior US evening"
+2027-12-17,umich_final,10:00,official,UMich release-date file
+2027-12-22,pce,08:30,official,BEA calendar + OMB

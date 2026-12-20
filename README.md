@@ -73,6 +73,14 @@ and a `# covers through: YYYY-MM-DD` header. When the Fed, BLS, or NYSE publish 
 dates, bump the header, and regenerate. The generator fails on a listed date that is not a
 trading day. Regenerating over an existing range is a no-op.
 
+## Candidate events (not in the feed)
+
+`data/candidate_events_2027.csv` lists 2027 dates for events that have no flag: PPI, PCE, retail sales, GDP, ECI,
+JOLTS, ISM, UMich sentiment, FOMC minutes, ECB, BOJ, BOE, Russell reconstitution, and Treasury refunding.
+No script reads it. `status` is `official` (published by the source) or `derived` (from a rule; check it again
+when the source publishes). To make one a flag, move its dates to a list in `data/` and add it to `scripts/date-lists.js`
+and to the generator.
+
 ## Guard rails
 
 - `process-data.js` **exits non-zero** if the current date is missing from the CSV. It never
