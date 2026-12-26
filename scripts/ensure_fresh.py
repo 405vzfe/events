@@ -11,16 +11,20 @@ Stdlib only, so cron's bare python3 can run it.
 """
 import datetime as dt
 import json
+import os
 import subprocess
 import sys
 import time
 import urllib.request
+from pathlib import Path
 
 FEED = "https://405vzfe.github.io/events/events.json"
 REPO = "405vzfe/events"
 WORKFLOW = "update-data.yml"
 WAIT_S = 900   # Pages CDN can serve a cached copy for up to 10 min
 POLL_S = 30
+HUB_BIN = Path(os.environ.get("HUB_BIN") or Path.home() / "programs" / "llm-hub" / "hub")
+BUN_BIN = Path.home() / ".bun" / "bin"
 
 sys.path.insert(0, "/home/nicholas/programs/trading/research/scripts/nightly")
 
@@ -39,12 +43,35 @@ def live_date() -> str:
         return ""
 
 
+def _hub_cmd(args: list[str]) -> None:
+    if os.environ.get("HUB_NO_NOTIFY"):
+        return
+    hub_bin = Path(os.environ["HUB_BIN"]) if os.environ.get("HUB_BIN") else HUB_BIN
+    if not hub_bin.exists():
+        log(f"hub binary missing at {hub_bin}")
+        return
+    env = os.environ.copy()
+    path = env.get("PATH", "")
+    bun_dir = str(BUN_BIN)
+    if bun_dir not in path.split(os.pathsep):
+        env["PATH"] = f"{bun_dir}{os.pathsep}{path}" if path else bun_dir
+    try:
+        r = subprocess.run([str(hub_bin), *args], capture_output=True, text=True, timeout=15, env=env)
+        if r.returncode != 0:
+            log(f"hub {args[0]} failed (exit {r.returncode}): {r.stderr.strip()[:200]}")
+    except Exception as e:  # noqa: BLE001
+        log(f"hub {args[0]} failed: {e}")
+
+
 def alert(msg: str) -> None:
     try:
         from discord_lib import post_content
         post_content(msg, ua="events-feed-check/1.0")
     except Exception as e:  # noqa: BLE001
         log(f"alert failed: {e}")
+    _hub_cmd(["tell", f"Events feed stale\n{msg[:1900]}"])
+    _hub_cmd(["issue", "Events feed stale", "--id", "events-feed-stale", "--level", "bad", "--by", "events-feed",
+              "--detail", msg[:2000], "--fix", f"Check https://github.com/{REPO}/actions"])
 
 
 def main() -> int:
@@ -52,6 +79,7 @@ def main() -> int:
     got = live_date()
     if got == want:
         log(f"OK feed date {got}")
+        _hub_cmd(["issue", "--id", "events-feed-stale", "--by", "events-feed", "--resolve"])
         return 0
 
     log(f"STALE feed date {got!r}, want {want}; dispatching {WORKFLOW}")
